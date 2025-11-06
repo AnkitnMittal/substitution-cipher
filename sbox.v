@@ -24,6 +24,7 @@ module sbox(
     not(nx1, x_in[1]);
     not(nx0, x_in[0]);
 
+    /* ---------- Forming Minterms ---------- */
     and(m[0], nx3, nx2, nx1, nx0);
     and(m[1], nx3, nx2, nx1, x_in[0]);
     and(m[2], nx3, nx2, x_in[1], nx0);
@@ -41,6 +42,7 @@ module sbox(
     and(m[14], x_in[3], x_in[2], x_in[1], nx0);
     and(m[15], x_in[3], x_in[2], x_in[1], x_in[0]);
 
+    /* ---------- Defining Each Output bit wrt Minterms using truth table ---------- */
     or(y_out[3], m[0], m[2], m[5], m[6], m[7], m[9], m[11], m[13]);
     or(y_out[2], m[0], m[1], m[2], m[5], m[10], m[11], m[12], m[15]);
     or(y_out[1], m[0], m[4], m[5], m[6], m[8], m[9], m[10], m[15]);
