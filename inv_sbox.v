@@ -24,6 +24,7 @@ module inv_sbox(
     not(ny1, y_in[1]);
     not(ny0, y_in[0]);
 
+    /* ---------- Forming Minterms ---------- */
     and(m[0], ny3, ny2, ny1, ny0);
     and(m[1], ny3, ny2, ny1, y_in[0]);
     and(m[2], ny3, ny2, y_in[1], ny0);
@@ -41,6 +42,7 @@ module inv_sbox(
     and(m[14], y_in[3], y_in[2], y_in[1], ny0);
     and(m[15], y_in[3], y_in[2], y_in[1], y_in[0]);
 
+    /* ---------- Defining Each Output bit wrt Minterms using truth table ---------- */
     or(x_out[3], m[0], m[3], m[5], m[6], m[7], m[9], m[10], m[12]);
     or(x_out[2], m[0], m[2], m[5], m[7], m[8], m[9], m[11], m[15]);
     or(x_out[1], m[0], m[1], m[6], m[7], m[8], m[11], m[12], m[13]);
