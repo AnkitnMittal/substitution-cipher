@@ -13,8 +13,8 @@ we get,
 */
 
 module inv_sbox(
-    input wire[3:0] y_in;
-    output wire[3:0] x_out;
+    input wire[3:0] y_in,
+    output wire[3:0] x_out
 );
     wire ny3, ny2, ny1, ny0;
     wire[15:0] m;

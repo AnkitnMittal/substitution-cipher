@@ -13,8 +13,8 @@ we get,
 */
 
 module sbox(
-    input wire[3:0] x_in;
-    output wire[3:0] y_out;
+    input wire[3:0] x_in,
+    output wire[3:0] y_out
 );
     wire nx3, nx2, nx1, nx0;
     wire[15:0] m;
